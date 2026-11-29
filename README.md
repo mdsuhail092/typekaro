@@ -1,4 +1,4 @@
-Hostinger VPS KVM 2 Black Friday Sale - 85%+ Off + Additional 20%+ Referral Discount & ₹37,382 Savings
+# Hostinger VPS KVM 2 Black Friday Sale - 85%+ Off + Additional 20%+ Referral Discount & ₹37,382 Savings
 
 <!-- Hostinger VPS KVM 2 Sale Banner -->
 <p align="center">
